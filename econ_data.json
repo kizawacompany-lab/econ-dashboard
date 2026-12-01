@@ -13,7 +13,7 @@
     "jp_unemployment": {
       "mode": "auto",
       "source": "総務省 労働力調査（e-Stat、原数値・季節調整なし）",
-      "asof": "2026/09"
+      "asof": "2026/10"
     },
     "jp_job_ratio": {
       "mode": "manual",
@@ -68,12 +68,12 @@
     "us10y": {
       "mode": "auto",
       "source": "Yahoo Finance（^TNX）",
-      "asof": "2026/11"
+      "asof": "2026/12"
     },
     "us30y": {
       "mode": "auto",
       "source": "Yahoo Finance（^TYX）",
-      "asof": "2026/11"
+      "asof": "2026/12"
     },
     "us_core_cpi": {
       "mode": "auto",
@@ -88,7 +88,7 @@
     "nyse": {
       "mode": "auto",
       "source": "Yahoo Finance（^NYA）",
-      "asof": "2026/12/01"
+      "asof": "2026/12/02"
     },
     "wti": {
       "mode": "auto",
@@ -98,7 +98,7 @@
     "commodity_index": {
       "mode": "auto",
       "source": "S&P GSCI商品指数（Yahoo Finance ^SPGSCI）",
-      "asof": "2026/12/01"
+      "asof": "2026/12/02"
     },
     "cn_gdp": {
       "mode": "auto",
@@ -181,7 +181,7 @@
       "asof": ""
     }
   },
-  "updated": "2026-12-01 07:01",
+  "updated": "2026-12-02 07:02",
   "gdp": {
     "growth_yoy": -0.1,
     "growth_qoq": -0.0,
@@ -222,36 +222,36 @@
     ]
   },
   "fx": {
-    "usdjpy": 159.2,
-    "eurjpy": 174.7,
-    "usdjpy_change": -0.1,
+    "usdjpy": 159.3,
+    "eurjpy": 174.5,
+    "usdjpy_change": 0.1,
     "eurjpy_change": 0.1,
     "history_labels": [
-      "11/17",
       "11/18",
       "11/19",
       "11/20",
       "11/24",
       "11/25",
-      "11/26"
+      "11/26",
+      "11/27"
     ],
     "usdjpy_history": [
-      159.1,
       159.6,
       159.6,
       159.5,
       158.9,
       159.3,
-      159.2
+      159.2,
+      159.3
     ],
     "eurjpy_history": [
-      174.87,
-      175.17,
       174.37,
       173.44,
       174.58,
       174.65,
-      174.72
+      174.72,
+      174.45,
+      174.52
     ]
   },
   "rates": {
@@ -266,13 +266,13 @@
     "wage_month": "",
     "unemployment_basis": "原数値",
     "unemployment_yoy_pt": -0.2,
-    "unemployment_month": "2026/09",
+    "unemployment_month": "2026/10",
     "wage_growth": 4.6,
     "labor_trend": "flat"
   },
   "japan_extra": {
-    "nikkei225": 58711.11,
-    "nikkei_change": 1211.95,
+    "nikkei225": 60070.75,
+    "nikkei_change": 1359.64,
     "current_account": 2.37,
     "current_account_month": "2026/09",
     "tankan_label": "2026年9月調査",
@@ -289,19 +289,19 @@
     "core_cpi": 2.6,
     "unemployment": 4.1,
     "ff_rate": 4.0,
-    "us10y": 4.92,
-    "us30y": 5.3,
-    "nyse_composite": 23801.78,
-    "nyse_change": 0.04,
+    "us10y": 5.05,
+    "us30y": 5.41,
+    "nyse_composite": 23889.62,
+    "nyse_change": 0.37,
     "market_cap": 54.1,
     "gdp_qoq": 4.3,
     "gdp_prev": 2.2
   },
   "commodities": {
-    "wti": 82.57,
-    "wti_change": -0.51,
-    "crb": 651.49,
-    "crb_change": -4.86,
+    "wti": 86.34,
+    "wti_change": 3.94,
+    "crb": 669.71,
+    "crb_change": 18.24,
     "commodity_name": "S&P GSCI商品指数"
   },
   "china_macro": {
@@ -348,7 +348,7 @@
       "type": "warn"
     },
     {
-      "label": "WTI 83$/bbl",
+      "label": "WTI 86$/bbl",
       "type": "info"
     },
     {
@@ -421,7 +421,7 @@
       160.0,
       157.3,
       157.5,
-      159.2
+      159.3
     ],
     "usdjpy_1y": [
       153.6,
@@ -434,14 +434,14 @@
       160.0,
       157.3,
       157.5,
-      159.2
+      159.3
     ],
     "usdjpy_5y": [
       109.8,
       131.5,
       140.5,
       151.9,
-      159.2
+      159.3
     ],
     "usdjpy_10y": [
       108.8,
@@ -453,7 +453,7 @@
       131.5,
       140.5,
       151.9,
-      159.2
+      159.3
     ],
     "usdjpy_30y": [
       108.0,
@@ -467,7 +467,7 @@
       131.5,
       140.5,
       151.9,
-      159.2
+      159.3
     ],
     "eurjpy_6m": [
       184.9,
@@ -475,7 +475,7 @@
       185.6,
       178.5,
       176.5,
-      174.7
+      174.5
     ],
     "eurjpy_1y": [
       183.3,
@@ -488,14 +488,14 @@
       185.6,
       178.5,
       176.5,
-      174.7
+      174.5
     ],
     "eurjpy_5y": [
       122.4,
       143.8,
       159.8,
       163.5,
-      174.7
+      174.5
     ],
     "eurjpy_10y": [
       118.8,
@@ -507,7 +507,7 @@
       143.8,
       159.8,
       163.5,
-      174.7
+      174.5
     ],
     "eurjpy_30y": [
       136.0,
@@ -521,7 +521,7 @@
       143.8,
       159.8,
       163.5,
-      174.7
+      174.5
     ],
     "jp_cpi_6m": [
       2.0,
@@ -745,7 +745,7 @@
       5.29,
       4.93,
       4.92,
-      null
+      5.05
     ],
     "us10y_1y": [
       3.96,
@@ -758,14 +758,14 @@
       5.29,
       4.93,
       4.92,
-      null
+      5.05
     ],
     "us10y_5y": [
       3.88,
       3.87,
       4.57,
       4.16,
-      4.92
+      5.05
     ],
     "us10y_10y": [
       2.4,
@@ -777,7 +777,7 @@
       3.87,
       4.57,
       4.16,
-      4.92
+      5.05
     ],
     "us10y_30y": [
       6.41,
@@ -791,15 +791,15 @@
       3.88,
       3.87,
       4.57,
-      4.92
+      5.05
     ],
     "wti_6m": [
       84.67,
       85.76,
       90.42,
       104.12,
-      82.57,
-      null
+      82.4,
+      86.34
     ],
     "wti_1y": [
       67.02,
@@ -811,15 +811,15 @@
       85.76,
       90.42,
       104.12,
-      82.57,
-      null
+      82.4,
+      86.34
     ],
     "wti_5y": [
       80.26,
       71.65,
       71.72,
       57.42,
-      82.57
+      86.34
     ],
     "wti_10y": [
       60.42,
@@ -831,7 +831,7 @@
       71.65,
       71.72,
       57.42,
-      82.57
+      86.34
     ],
     "wti_30y": [
       22.0,
@@ -845,15 +845,15 @@
       80.26,
       71.65,
       71.72,
-      82.57
+      86.34
     ],
     "nikkei_6m": [
       64362.0,
       66312.0,
       66754.0,
       63290.0,
-      58711.0,
-      null
+      60071.0,
+      60356.0
     ],
     "nikkei_1y": [
       58850.0,
@@ -865,15 +865,15 @@
       66312.0,
       66754.0,
       63290.0,
-      58711.0,
-      null
+      60071.0,
+      60356.0
     ],
     "nikkei_5y": [
       28041.0,
       40369.0,
       39895.0,
       50339.0,
-      58711.0
+      60356.0
     ],
     "nikkei_10y": [
       21454.0,
@@ -885,7 +885,7 @@
       40369.0,
       39895.0,
       50339.0,
-      58711.0
+      60356.0
     ],
     "nikkei_30y": [
       18003.0,
@@ -899,7 +899,7 @@
       28041.0,
       40369.0,
       39895.0,
-      58711.0
+      60356.0
     ],
     "nyse_6m": [
       24108.0,
@@ -907,7 +907,7 @@
       23491.0,
       24293.0,
       23802.0,
-      null
+      23890.0
     ],
     "nyse_1y": [
       23494.0,
@@ -920,14 +920,14 @@
       23491.0,
       24293.0,
       23802.0,
-      null
+      23890.0
     ],
     "nyse_5y": [
       15429.0,
       17607.0,
       19097.0,
       22004.0,
-      23802.0
+      23890.0
     ],
     "nyse_10y": [
       12653.0,
@@ -939,7 +939,7 @@
       17607.0,
       19097.0,
       22004.0,
-      23802.0
+      23890.0
     ],
     "nyse_30y": [
       4393.0,
@@ -953,7 +953,7 @@
       15429.0,
       17607.0,
       19097.0,
-      23802.0
+      23890.0
     ],
     "us30y_6m": [
       5.28,
@@ -961,7 +961,7 @@
       5.64,
       5.31,
       5.3,
-      null
+      5.41
     ],
     "us30y_1y": [
       4.63,
@@ -974,14 +974,14 @@
       5.64,
       5.31,
       5.3,
-      null
+      5.41
     ],
     "us30y_5y": [
       3.66,
       4.22,
       4.79,
       4.84,
-      5.3
+      5.41
     ],
     "us30y_10y": [
       2.94,
@@ -993,7 +993,7 @@
       4.22,
       4.79,
       4.84,
-      5.3
+      5.41
     ],
     "us30y_30y": [
       6.8,
@@ -1007,7 +1007,7 @@
       3.66,
       4.22,
       4.79,
-      5.3
+      5.41
     ],
     "crb_6m": [
       686.1,
@@ -1015,7 +1015,7 @@
       730.4,
       754.4,
       651.5,
-      null
+      669.7
     ],
     "crb_1y": [
       610.9,
@@ -1028,14 +1028,14 @@
       730.4,
       754.4,
       651.5,
-      null
+      669.7
     ],
     "crb_5y": [
       610.1,
       535.6,
       549.6,
       548.5,
-      651.5
+      669.7
     ],
     "crb_10y": [
       442.4,
@@ -1047,7 +1047,7 @@
       535.6,
       549.6,
       548.5,
-      651.5
+      669.7
     ],
     "crb_30y": [
       215.3,
@@ -1061,7 +1061,7 @@
       610.1,
       535.6,
       549.6,
-      651.5
+      669.7
     ],
     "us_cpi_6m": [
       3.4,
@@ -1592,7 +1592,7 @@
       2.3
     ]
   },
-  "summary": "# キザワ・アンド・カンパニー 月次マクロ経済サマリー\n**2026年12月分析**\n\n---\n\n## 【総括】現在の世界経済の全体像と主要リスク\n\n世界経済は緩やかな成長基調（IMF見通し2.9%）が続く中、主要先進国間で明らかな足並みの乱れが生じています。米国が堅調な4.3%成長を維持する一方で、日本はマイナス成長に転じており、各国の金融政策スタンスも発散しつつあります。**主要リスク**は、中国景気減速（CPI0.7%の超低迷）による供給チェーン不安定化と、先進国間の金利差拡大がもたらす為替・資本流動の予測困難性です。\n\n---\n\n## 【日本経済】日本の景況と注目点\n\n日本経済は**深刻な局面**に入りつつあります。実質GDPがマイナス0.1%成長に落ち込む中、金銀短観の大企業製造業DIは24と堅調ですが、現実の経済活動とのギャップが注視点です。失業率2.4%は低水準ながら、企業物価指数7.1%の高止まりが実質賃金を蝕み、消費マインドの下押し要因となっています。日銀の政策金利1.23%引き上げも、財政負担増加と企業マインドの冷却につながりやすい局面です。\n\n---\n\n## 【海外経済】米国・世界経済の動向\n\n米国経済は**極めて堅調**で、4.3%の高成長を持続しながらFF金利4.0%を維持しています。失業率4.1%は完全雇用状態で、インフレもコア2.6%まで低下し、Fed の「軟着陸」シナリオが現実化しつつあります。一方、中国はCPI0.7%の深刻なデフレスパイラルに陥っており、4.5%の成長見通しとの乖離から構造的問題の存在が疑われます。WTI原油82.57ドルは供給不安と需要減速が相殺されている状況を示唆しています。\n\n---\n\n## 【経営への示唆】コンサルティング会社として経営者へのアドバイス\n\n**直近の経営課題**は、①日米金利差（米10年債4.92% vs 日本2.817%）が159.2円の円安を招き、仕入原価上昇圧力が続くこと、②国内需要の弱体化に対し米国需要が依然堅牢であることから、**対米ビジネスの比重強化**が急務であることです。同時に、企業物価7.1%と総合CPI2.4%の乖離が解消されるまで、原材料コスト抑制と経営効率化は継続必須です。中国リスク回避と米国へのシフト、そして価格転嫁戦略の早期実行を推奨します。",
-  "summary_date": "2026年12月01日 07:01",
-  "summary_en": "# MACROECONOMIC SUMMARY FOR THE BOARD\n**December 1, 2026**\n\n---\n\n## [OVERVIEW]\nGlobal economic momentum remains resilient despite emerging headwinds, with the world economy forecasted at 2.9% growth while developed markets outpace expectations. However, significant divergence exists between regions: the US demonstrates robust expansion, while Japan faces contraction and China shows concerning deflationary pressures. Currency volatility, elevated long-term interest rates, and commodity price stability present both risks and opportunities for multinational operations and capital allocation decisions.\n\n---\n\n## [JAPAN ECONOMY]\nJapan's economy contracted in the latest quarter at -0.1% annualized, signaling stagnation despite tight labor conditions (2.4% unemployment) and stable core inflation at 2.3%. Business sentiment among large manufacturers remains cautiously optimistic at a Tankan DI of 24, suggesting moderate confidence despite current headwinds. The robust current account surplus of 2.37 trillion yen reflects strong export competitiveness, though producer inflation (CGPI +7.1% YoY) continues pressuring margins and suggests persistent cost management challenges ahead.\n\n---\n\n## [GLOBAL ECONOMY]\nThe United States economy demonstrates exceptional strength with 4.3% annualized GDP growth, though inflation remains sticky at 3.7% core CPI despite Federal Reserve rates at 4.0%. China's economic outlook is concerning—with 0.7% CPI deflation and an IMF growth forecast of only 4.5%—indicating potential demand weakness and deflationary spiral risks. The 10-year US Treasury yield at 4.92% significantly exceeds Japan's 2.817%, reflecting divergent monetary policy trajectories and creating substantial cross-border capital allocation incentives.\n\n---\n\n## [STRATEGIC IMPLICATIONS]\n**For Executives:** Japanese firms should prioritize cost structure optimization given producer inflation pressures while leveraging current account strength for strategic M&A or capacity investments abroad. The yen's weakness (159.2 USD/JPY) provides temporary export competitiveness gains, but executives must prepare for potential yen appreciation if rate differentials narrow. Increased geographic diversification toward the resilient US market is prudent, while China exposure warrants cautious reassessment given deflationary signals. Consider accelerating hedging strategies for long-duration dollar liabilities given the significant 10-year rate premium."
+  "summary": "# キザワ・アンド・カンパニー 月次マクロ経済サマリー\n**2026年12月2日作成**\n\n---\n\n## 【総括】現在の世界経済の全体像と主要リスク\n\n世界経済は緩やかな成長局面にありますが、地域による温度差が顕著です。米国は堅調（GDP年率4.3%）である一方、日本は実質GDPが前期比年率-0.1%とマイナス成長に陥っており、調整局面の兆候が見られます。インフレ圧力は各国で和らぎつつも、商品価格（WTI原油86$）は依然として高止まりしており、金融政策の正常化と成長率低迷の両立というジレンマが続いています。\n\n## 【日本経済】日本の景況と注目点\n\n日本経済は減速局面に転じています。実質GDPマイナス成長である一方、企業物価指数（前年比7.1%）は依然高く、コスト圧力が継続中です。銀行短観の大企業製造業DIが24と低迷し、企業マインドの慎重さを示唆しています。失業率は2.4%と低水準を保ち、労働市場は比較的堅調ですが、成長率の鈍化が賃金・消費へ波及するリスクが懸念されます。\n\n## 【海外経済】米国・世界経済の動向\n\n米国は依然として底堅く、GDP年率4.3%成長と堅調です。ただしFF金利4.0%という比較的高い金利水準を維持しており、金融引き締めの副作用が潜在的に存在します。中国はGDP成長率4.5%見通しと減速が続き、CPI0.7%と低インフレですが、内需が弱含んでいます。世界平均GDP成長率は2.9%と低成長に甘んじており、各国間の成長格差が今後の為替・資本フローに影響を与える可能性があります。\n\n## 【経営への示唆】コンサルティング会社として経営者へのアドバイス\n\n**直近の経営課題は三点です。** 第一に、日本企業は円安メリット（USD/JPY 159.3）を維持しながらも、実質成長率の低迷に対応した構造改革が必須です。第二に、企業物価の高止まり（7.1%）から消費者物価（総合CPI 2.4%）への転嫁が不完全であり、利益率の圧縮リスクが継続しています。第三に、米国経済の堅調性を背景とした対米ビジネスへのポジション強化と、同時に中国市場の成長率低下に対応した事業ポートフォリオの再評価が、今期以降の重要な経営判断となるでしょう。",
+  "summary_date": "2026年12月02日 07:02",
+  "summary_en": "# MACROECONOMIC SUMMARY FOR THE BOARD\n**December 2, 2026**\n\n---\n\n## [OVERVIEW] Global Economic Landscape and Key Risks\n\nThe global economy is experiencing a divergent recovery pattern, with the US demonstrating robust growth while Japan and broader OECD regions show concerning softness. Inflationary pressures remain elevated across major economies, though trending downward in China, creating a complex environment for monetary policy decisions. Currency volatility—particularly the USD/JPY at 159.3—reflects persistent interest rate differentials and geopolitical uncertainties that warrant close monitoring for companies with international exposure.\n\n---\n\n## [JAPAN ECONOMY] Japan's Economic Conditions and Key Points\n\nJapan's economy is contracting, with real GDP declining 0.1% (annualized QoQ), signaling potential stagflation risks as inflation remains sticky at 2.4% core CPI despite economic weakness. Manufacturing sentiment remains subdued with the Tankan large manufacturing DI at 24, indicating business confidence has not recovered sufficiently to drive expansion. The strong current account surplus of ¥2.37 trillion provides a macroeconomic cushion, though the BOJ's modest rate at 1.23% suggests limited room for further accommodation without destabilizing currency markets.\n\n---\n\n## [GLOBAL ECONOMY] US, China, and World Economic Trends\n\nThe United States remains the global growth engine with 4.3% annualized GDP growth, though elevated core CPI at 2.6% and 10Y Treasury yields at 5.05% suggest the Fed funds rate at 4.0% may persist longer than markets anticipated. China's economy is projected to grow at 4.5% (IMF), but the low 0.7% CPI indicates deflationary pressures and potential overcapacity that could suppress commodity demand. World GDP growth is forecast at a moderate 2.9%, with WTI crude at $86.34 and the commodity index at 669.71 reflecting cautious risk sentiment.\n\n---\n\n## [STRATEGIC IMPLICATIONS] Advice for Executives from a Consulting Perspective\n\n**Immediate Actions:** Reassess yen exposure and hedging strategies given the sustained 159.3 USD/JPY level; consider selective hedging to protect margins on dollar-denominated revenues while monitoring BOJ policy shifts. **Medium-term:** Japanese companies should prioritize operational efficiency and cost management given domestic economic contraction—invest in automation and digital transformation to offset inflationary pressures on COGS. **Capital Allocation:** Rotate toward US-listed assets and dollar-based returns given superior growth dynamics, while maintaining disciplined exposure to China given deflationary risks; reduce commodity-intensive operations or secure long-term contracts at current price levels."
 }
